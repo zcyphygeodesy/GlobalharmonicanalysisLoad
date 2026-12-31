@@ -8,7 +8,7 @@ https://www.zcyphygeodesy.com/en/h-nd-139.html
 ![](https://24192633.s21i.faiusr.com/2/ABUIABACGAAgvLbQuQYo58el4AMwlg44ugk.jpg)
 ![](https://24192633.s21i.faiusr.com/2/ABUIABACGAAgvLbQuQYoydjewwUwlg44ugk.jpg)
 ## [Main program for test entrance]
-    GobalharmonicanalysisLoad.f90
+    GlobalharmonicanalysisLoad.f90
     Input parameters: knd - =0 landwater EWH variation, =1 sea level variation =-1 surface atmosphere variation.
     Input parameters: loadfl - = the data file name, in the file include all the load EWH spherical coordinate grid time series file names. 
     The seventh numerical value of load EWH grid file header is the long integer time agreed by ETideLoad.

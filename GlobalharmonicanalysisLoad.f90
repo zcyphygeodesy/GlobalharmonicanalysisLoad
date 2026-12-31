@@ -1,10 +1,10 @@
-!  GobalharmonicanalysisLoad.f90 
+!  GlobalharmonicanalysisLoad.f90 
 !
 !  FUNCTIONS:
-!  GobalharmonicanalysisLoad - Entry point of console application.
+!  GlobalharmonicanalysisLoad - Entry point of console application.
 !
 !****************************************************************************
-      program GobalharmonicanalysisLoad
+      program GlobalharmonicanalysisLoad
       implicit none
 	character*800::dtmfl,loadfl
 	integer knd
